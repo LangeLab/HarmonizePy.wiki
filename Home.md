@@ -55,7 +55,3 @@ That is the entire API for most use cases. `result` is a `pandas.DataFrame` with
 - Ritchie ME et al. "limma powers differential expression analyses for RNA-sequencing and microarray studies." *Nucleic Acids Research* 43(7):e47, 2015.
 - Voß H et al. "HarmonizR enables data harmonization across independent proteomic datasets with appropriate handling of missing values." *Nature Communications* 13:3523, 2022.
 - Schlumbohm S, Neumann JE, Neumann P. "HarmonizR: blocking and singular feature data adjustment improve runtime efficiency and data preservation." *BMC Bioinformatics*, 2025.
-
----
-
-*[[Home]] · [GitHub](https://github.com/LangeLab/HarmonizePy) · [Issues](https://github.com/LangeLab/HarmonizePy/issues) · v0.3.2 · GPL-3.0*
